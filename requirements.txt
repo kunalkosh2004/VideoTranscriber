@@ -1,0 +1,6 @@
+google-genai>=0.7.0
+python-dotenv>=1.0.1
+pydantic>=2.9.0
+ffmpeg-python>=0.2.0
+rich>=13.9.0
+tenacity>=9.0.0
